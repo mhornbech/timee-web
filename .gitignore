@@ -1,0 +1,30 @@
+
+# Dependencies
+node_modules/
+
+# Vite production build
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Test coverage
+coverage/
+
+# Local editor settings
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
